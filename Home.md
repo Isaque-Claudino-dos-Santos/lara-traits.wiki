@@ -1,15 +1,15 @@
 # Sumario
 
-- [Importar Pacote](../Importar-Pacote)
+- [Importar Pacote](./Importar-Pacote)
 
 - Funções
-  - [trait.use()](../trait.use())
-  - [trait.instanceOf()](../trait.instanceOf())
+  - [trait.use()](./trait.use())
+  - [trait.instanceOf()](./trait.instanceOf())
 
 - Modificadores de Acesso
-  - [Privado](../Modificadores-de-Acesso-Privado)
+  - [Privado](./Modificadores-de-Acesso-Privado)
 
-- [Problema de Detecção de Tipagem](../Problema-de-Detecção-de-Tipagem)
+- [Problema de Detecção de Tipagem](./Problema-de-Detecção-de-Tipagem)
 
 # Introdução
 
