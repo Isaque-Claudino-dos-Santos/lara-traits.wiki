@@ -36,3 +36,7 @@ class Base {
 ```
 
 Agora o que foi feito em **PHP** foi feito em **Typescript**.
+
+## Conclusão
+
+Nesse pacote além de pode herdar de método também é possível herdar de propriedade entre outras funcionalidades que esta documentada.  
